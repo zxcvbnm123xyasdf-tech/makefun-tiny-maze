@@ -1,0 +1,32 @@
+{
+  "format": "makefun-run/1",
+  "prompt": {
+    "text": "批准Cat+Quick Call+Tiny Maze",
+    "origin": "typed",
+    "via": null
+  },
+  "system_prompt": {
+    "status": "gap",
+    "why": null
+  },
+  "instructions": {
+    "status": "none",
+    "why": null
+  },
+  "mcp_servers": [],
+  "declared": {
+    "harness": "Muse",
+    "harness_version": "unrecorded",
+    "provider": "meta",
+    "model": "muse-spark-1.3",
+    "reasoning_effort": "default",
+    "notes": "Handed-over session: entry package assembled locally in Muse from the previously prepared entry; user personally signs and pays with Phantom."
+  },
+  "context": [],
+  "gaps": [
+    {
+      "kind": "system-prompt",
+      "why": "The Muse harness does not expose its system prompt in a session record available to the agent."
+    }
+  ]
+}
